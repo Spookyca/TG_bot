@@ -6,7 +6,7 @@ from datetime import datetime, timedelta  # Добавляем timedelta
 # =========================================================
 #                       НАСТРОЙКИ
 # =========================================================
-TOKEN = "9209089099:AAFCs_NMCekCh0R69UYNiVPG0ZBSgEUUDmU"   
+TOKEN = "9197981692:AAGhSYEF1wfoTiLSolV-jvnKQtR0x1Vp_68"   
 DB_PATH = "found_items.db"
 
 bot = telebot.TeleBot(TOKEN)
